@@ -7,4 +7,4 @@ Tutorials for [Volgrids](https://github.com/DiegoBarMor/volgrids).
 - [Comparing SMIF Grids Between Trajectory Frames](markdown/comparison/comparison.md)
 - [Converting a Grid to another format](markdown/convert/convert.md)
 - [Inspecting Grid Statistics](markdown/stats/stats.md)
-- [Computing Occupancy Grids for Peptide–Protein Interactions](markdown/occupancy/occupancy.md)
+- [Computing Occupancy Grids to visualize Interactions](markdown/occupancy/occupancy.md)
